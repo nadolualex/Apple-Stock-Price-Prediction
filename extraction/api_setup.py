@@ -16,4 +16,3 @@ if __name__ == "__main__":
     today_data = download_data("AAPL", interval='1d')
     print(f"Company: {apple.info.get('longName', 'N/A')}")
     print(f"Today's Close Price: {today_data['Close'].iloc[-1]}")
-
