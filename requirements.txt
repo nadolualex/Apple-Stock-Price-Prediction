@@ -1,4 +1,5 @@
-yfinance
-pandas
-numpy
-
+yfinance~=0.2.66
+pandas~=2.2.1
+numpy~=1.26.4
+matplotlib~=3.9.4
+seaborn~=0.13.2
