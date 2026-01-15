@@ -20,6 +20,13 @@ def main():
     # Ensure results directory exists
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     
+    # 0. Market Comparison Analysis
+    print("\n" + "="*70)
+    print("STEP 0/5: Market Comparison (AAPL vs S&P 500)")
+    print("="*70)
+    from market_comparison import run_market_analysis
+    run_market_analysis()
+    
     # 1. Linear Regression
     print("\n" + "="*70)
     print("STEP 1/5: Linear Regression")
